@@ -2,7 +2,7 @@
 
 Built this with Rhitam to get a working dust, temperature, and humidity monitor off the breadboard and into a usable enclosure. Mostly wanted hands-on practice with analog sensor readings, basic sensor math, and designing a tight 3D-printed case.
 
-![Main Screen](images/hero_dashboard.jpg)
+![Main Screen](images/display_view.jpg)
 
 ## What it does
 - Reads raw voltage (`Vo`) from a Sharp optical dust sensor and converts it to µg/m³ and a rough AQI estimate.
@@ -22,8 +22,8 @@ Built this with Rhitam to get a working dust, temperature, and humidity monitor 
 - Enclosure printed in orange PLA (Bambu Lab P1S)
 
 ## Photos
-![Details Screen](images/details_screen.jpg)
-![Ports and Vents](images/enclosure_ports.jpg)
+![Details Screen](images/front_view.jpg)
+![Ports and Vents](images/side_angle.jpg)
 
 ## Build notes
 - Wired everything per `hardware/wiring_diagram.png`.
