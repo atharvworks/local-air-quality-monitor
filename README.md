@@ -32,6 +32,10 @@ Built this with Rhitam to get a working dust, temperature, and humidity monitor 
 - Code is in `firmware/air_monitor.ino`. Flash it to an Arduino Nano using the Arduino IDE after installing Wire, AHT10, and your OLED library.
 - *Known quirk:* Raw Sharp readings jump around a bit—still need to check them against a proper reference monitor and tune the smoothing.
 
+## Wiring Diagram
+<img src="hardware/wiring_diagram.jpg" width="550" alt="Wiring Diagram">
+
+
 ## Next steps
 - Better noise filtering on `Vo`
 - Basic calibration against a known reference
