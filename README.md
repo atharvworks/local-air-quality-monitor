@@ -1,6 +1,6 @@
 # Local Air Quality Monitor
 
-Built this with Darsh to get a working dust, temperature, and humidity monitor off the breadboard and into a usable enclosure. Mostly wanted hands-on practice with analog sensor readings, basic sensor math, and designing a tight 3D-printed case.
+Built this with Rhitam to get a working dust, temperature, and humidity monitor off the breadboard and into a usable enclosure. Mostly wanted hands-on practice with analog sensor readings, basic sensor math, and designing a tight 3D-printed case.
 
 ![Main Screen](images/hero_dashboard.jpg)
 
