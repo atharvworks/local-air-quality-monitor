@@ -19,7 +19,7 @@ Built this with Rhitam to get a working dust, temperature, and humidity monitor 
 - 0.96" OLED display
 - Boost/step-up module (tuned to 5.1V)
 - 3.7V cell, rocker switch, USB-C cutout
-- Enclosure printed in orange PLA (Bambu Lab P1S)
+- Enclosure printed in orange PLA Pro+ (Bambu Lab P1S)
 
 ## Photos
 <p align="left">
