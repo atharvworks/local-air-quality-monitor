@@ -6,7 +6,7 @@ The enclosure is designed specifically for an Arduino Nano, Sharp GP2Y1010AU0F d
 - `enclosure_top.stl` - Top lid with OLED cutout, vent slots, and mounting alignment.
 - `enclosure_base.stl` - Bottom shell with USB-C cutout, rocker switch housing, and dust sensor vents.
 
-## Print Settings (PLA)
+## Print Settings (PLA Pro+)
 - **Layer Height:** 0.20 mm
 - **Infill:** 15% (Gyroid)
 - **Supports:** Only required on overhangs for the switch/USB cutouts
